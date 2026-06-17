@@ -4608,3 +4608,5 @@ void CWallet::DisconnectChainNotifications()
 }
 
 } // namespace wallet
+
+// Core-Gate demo source change.
