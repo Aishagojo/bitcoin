@@ -725,3 +725,5 @@ BOOST_FIXTURE_TEST_CASE(RemoveTxs, TestChain100Setup)
 
 BOOST_AUTO_TEST_SUITE_END()
 } // namespace wallet
+
+// Core-Gate demo test coverage.
